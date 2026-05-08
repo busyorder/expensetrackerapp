@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "155676927889",
+    "firebase_url": "https://expensetracker-68f34-default-rtdb.firebaseio.com",
+    "project_id": "expensetracker-68f34",
+    "storage_bucket": "expensetracker-68f34.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:155676927889:android:3e76fdb708182aa124dc30",
+        "android_client_info": {
+          "package_name": "com.busyorder.expensetrackerapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "155676927889-57ohioa3e85vkajnl9k6algl70a19641.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlXhEQc5vHNrfO4cVX_6nqECIxLePQN0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "155676927889-57ohioa3e85vkajnl9k6algl70a19641.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

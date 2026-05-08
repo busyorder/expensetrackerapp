@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@android:drawable/ic_menu_view"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/nav_daily"
+        android:icon="@android:drawable/ic_menu_day"
+        android:title="Daily" />
+
+    <item
+        android:id="@+id/nav_monthly"
+        android:icon="@android:drawable/ic_menu_month"
+        android:title="Monthly" />
+
+    <!-- 🔥 NEW: Yearly -->
+    <item
+        android:id="@+id/nav_yearly"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="Yearly" />
+
+    <item
+        android:id="@+id/nav_logout"
+        android:icon="@android:drawable/ic_lock_power_off"
+        android:title="Logout" />
+
+</menu>

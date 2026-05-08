@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Expense Tracker</string>
+    <!-- Replace this with your web client id from Firebase console -> OAuth2 client (for Google Sign-In) -->
+    <string name="default_web_client_id">155676927889-57ohioa3e85vkajnl9k6algl70a19641.apps.googleusercontent.com</string>
+</resources>

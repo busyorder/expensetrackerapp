@@ -1,0 +1,67 @@
+<manifest package="com.busyorder.expensetrackerapp"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.RECEIVE_SMS" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+
+    <!-- Required only for UPI SMS — do not use READ_SMS on Android 12+ -->
+    <uses-permission
+        android:name="android.permission.READ_SMS"
+        android:maxSdkVersion="30" />
+
+    <uses-feature
+        android:name="android.hardware.telephony"
+        android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:label="Track Your Expenses"
+        android:theme="@style/Theme.ExpenseTracker"
+        android:icon="@drawable/ic_app_logo">
+
+        <!-- Launcher -->
+        <activity
+            android:name="com.busyorder.expensetrackerapp.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <activity android:name="com.busyorder.expensetrackerapp.LoginActivity" />
+        <activity android:name="com.busyorder.expensetrackerapp.RegisterActivity" />
+        <activity android:name="com.busyorder.expensetrackerapp.MainActivity" />
+        <activity android:name="com.busyorder.expensetrackerapp.AddExpenseActivity" />
+        <activity android:name="com.busyorder.expensetrackerapp.DailyReportActivity" />
+        <activity android:name="com.busyorder.expensetrackerapp.MonthlyReportActivity" />
+        <activity android:name="com.busyorder.expensetrackerapp.YearlyReportActivity" />
+
+        <!-- SMS Receiver -->
+        <receiver
+            android:name=".services.SmsReceiver"
+            android:exported="true"
+            android:enabled="true">
+            <intent-filter>
+                <action android:name="android.provider.Telephony.SMS_RECEIVED"/>
+            </intent-filter>
+        </receiver>
+
+        <!-- Notification Listener (UPI Auto Detection) -->
+        <service
+            android:name=".services.NotificationListener"
+            android:enabled="true"
+            android:exported="true"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService"/>
+            </intent-filter>
+        </service>
+
+
+    </application>
+
+</manifest>
